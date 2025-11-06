@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Backup rules for Android Backup Service.
+
+    See https://developer.android.com/guide/topics/data/backup
+-->
+<full-backup-content>
+    <!-- Include the following files or directories. -->
+    <!-- <include domain="file" path="." /> -->
+    <!-- <include domain="database" path="database_name.db" /> -->
+    <!-- <include domain="sharedpref" path="shared_prefs_name.xml" /> -->
+    
+    <!-- Exclude the following files or directories. -->
+    <!-- <exclude domain="file" path="temp/" /> -->
+    <!-- <exclude domain="database" path="temp.db" /> -->
+    <!-- <exclude domain="sharedpref" path="temp_prefs.xml" /> -->
+</full-backup-content>
